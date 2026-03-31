@@ -1,0 +1,1433 @@
+Missing Media Scanner
+============================================================
+
+Scanning TV shows in: \\192.168.1.147\Domestic_Series
+Found 385 TV shows
+
+Analyzing: 1000 Ways to Die (2008) (63 files)...
+Analyzing: 1883 (2021) (11 files)...
+Analyzing: 1923 (2022) (15 files)...
+Analyzing: 2 Broke Girls (2011) (139 files)...
+Analyzing: 7 Deadly Sins (2014) (7 files)...
+Analyzing: A Cook's Tour (2002) (35 files)...
+Analyzing: A Discovery of Witches (2018) (25 files)...
+Analyzing: Action (1999) (14 files)...
+Analyzing: Adam & PohÆs Great Australian Bites (2023) (8 files)...
+Analyzing: Adam and Poh's Malaysia in Australia (2021) (6 files)...
+Analyzing: Airwolf (1984) (75 files)...
+Analyzing: Alice (1976) (81 files)...
+Analyzing: All in the Family (1971) (203 files)...
+Analyzing: Ally McBeal (1997) (112 files)...
+Analyzing: American Chopper (2003) (231 files)...
+Analyzing: American Crime Story (2016) (29 files)...
+Analyzing: Angel (1999) (110 files)...
+Analyzing: Angry Boys (2011) (12 files)...
+Analyzing: Anne Rice's Mayfair Witches (2023) (16 files)...
+Analyzing: Another Period (2015) (32 files)...
+Analyzing: Anthony Bourdain - No Reservations (2005) (89 files)...
+Analyzing: Anthony Bourdain - Parts Unknown (2013) (96 files)...
+Analyzing: Apocalypse - World War II (2009) (5 files)...
+Analyzing: Ark II (1976) (16 files)...
+Analyzing: Around the World in 80 Days (2021) (8 files)...
+Analyzing: Arrested Development (2003) (84 files)...
+Analyzing: Arrow (2012) (170 files)...
+Analyzing: Ash vs Evil Dead (2015) (30 files)...
+Analyzing: Atlanta (2016) (41 files)...
+Analyzing: Band of Brothers (2001) (14 files)...
+Analyzing: Banshee (2013) (38 files)...
+Analyzing: Battlestar Galactica (1978) (21 files)...
+Analyzing: Battlestar Galactica (2003) (78 files)...
+Analyzing: Below Deck (2013) (189 files)...
+Analyzing: Below Deck Down Under (2022) (52 files)...
+Analyzing: Below Deck Mediterranean (2016) (168 files)...
+Analyzing: Below Deck Sailing Yacht (2020) (84 files)...
+Analyzing: Better Call Saul (2015) (63 files)...
+Analyzing: Bewitched (1964) (254 files)...
+Analyzing: Big Little Lies (2017) (14 files)...
+Analyzing: Big Love (2006) (53 files)...
+Analyzing: Black Mirror (2011) (33 files)...
+Analyzing: Black Sails (2014) (38 files)...
+Analyzing: Blood Ties (2007) (22 files)...
+Analyzing: Blue Planet II (2017) (8 files)...
+Analyzing: Boardwalk Empire (2010) (57 files)...
+Analyzing: Bonanza (1959) (397 files)...
+Analyzing: Bones (2005) (246 files)...
+Analyzing: Breaking Bad (2008) (63 files)...
+Analyzing: Brilliant Minds (2024) (17 files)...
+Analyzing: Brooklyn Nine-Nine (2013) (153 files)...
+Analyzing: Buck Rogers in the 25th Century (1979) (34 files)...
+Analyzing: Buffy the Vampire Slayer (1997) (144 files)...
+Analyzing: CSI - Crime Scene Investigation (2000) (396 files)...
+Analyzing: CSI - Miami (2002) (232 files)...
+Analyzing: CSI - NY (2004) (197 files)...
+Analyzing: Caprica (2010) (18 files)...
+Analyzing: Cashmere Mafia (2008) (7 files)...
+Analyzing: Chappelle's Show (2003) (28 files)...
+Analyzing: Charlie's Angels (1976) (111 files)...
+Analyzing: Cheers (1982) (290 files)...
+Analyzing: Chef's Table (2015) (28 files)...
+Analyzing: Chilling Adventures of Sabrina (2018) (36 files)...
+Analyzing: Chuck (2007) (92 files)...
+Analyzing: Clarkson's Farm (2021) (32 files)...
+Analyzing: Community (2009) (111 files)...
+Analyzing: Cosmos (2014) (26 files)...
+Analyzing: Coupling (2000) (7 files)...
+Analyzing: Covert Affairs (2010) (73 files)...
+Analyzing: DC's Legends of Tomorrow (2016) (110 files)...
+Analyzing: Dallas (1978) (330 files)...
+Analyzing: Dark (2017) (42 files)...
+Analyzing: Dark Matter (2024) (8 files)...
+Analyzing: Das Boot (2018) (32 files)...
+Analyzing: Deadliest Catch (2005) (368 files)...
+Analyzing: Deadwood (2004) (43 files)...
+Analyzing: Def Comedy Jam (1992) (77 files)...
+Analyzing: Dekalog (1989) (10 files)...
+Analyzing: Derry Girls (2018) (19 files)...
+Analyzing: Detectorists (2014) (18 files)...
+Analyzing: Dexter (2006) (97 files)...
+Analyzing: Dexter - New Blood (2021) (10 files)...
+Analyzing: Dexter - Original Sin (2024) (10 files)...
+Analyzing: Dexter - Resurrection (2025) (10 files)...
+Analyzing: Dirt (2007) (18 files)...
+Analyzing: Dirty Jobs (2005) (138 files)...
+Analyzing: Dirty Sexy Money (2007) (23 files)...
+Analyzing: Divorce (2016) (18 files)...
+Analyzing: Doctor Who (1963) (170 files)...
+Analyzing: Doctor Who (2005) (166 files)...
+Analyzing: Doctor Who (2023) (7 files)...
+Analyzing: Downton Abbey (2010) (55 files)...
+Analyzing: Dune (2000) (4 files)...
+Analyzing: ER (1994) (355 files)...
+Analyzing: Earth (2023) (3 files)...
+Analyzing: Eastbound & Down (2009) (54 files)...
+Analyzing: Elementary (2012) (155 files)...
+Analyzing: Elvira's Movie Macabre (1981) (32 files)...
+Analyzing: Emeril Live (1997) (384 files)...
+Analyzing: Endeavour (2013) (36 files)...
+Analyzing: Entourage (2004) (96 files)...
+Analyzing: Escape to the ChΓteau (2016) (49 files)...
+Analyzing: Eureka (2006) (75 files)...
+Analyzing: Everwood (2002) (89 files)...
+Analyzing: Everybody Loves Raymond (1996) (209 files)...
+Analyzing: Evil (2019) (51 files)...
+Analyzing: Extras (2005) (12 files)...
+Analyzing: FBI (2018) (138 files)...
+Analyzing: Fallout (2024) (13 files)...
+Analyzing: Family Tree (2013) (8 files)...
+Analyzing: Fargo (2014) (51 files)...
+Analyzing: Fawlty Towers (1975) (12 files)...
+Analyzing: Firefly (2002) (15 files)...
+Analyzing: Fixer Upper - Colorado Mountain House (2025) (3 files)...
+Analyzing: Fixer Upper - The Castle (2022) (4 files)...
+Analyzing: Flight of the Conchords (2007) (22 files)...
+Analyzing: Flipper (1964) (88 files)...
+Analyzing: Formula 1 - Drive to Survive (2019) (70 files)...
+Analyzing: Foyle's War (2002) (10 files)...
+Analyzing: Fraggle Rock (1983) (94 files)...
+Analyzing: Freaks and Geeks (1999) (19 files)...
+Analyzing: From the Earth to the Moon (1998) (12 files)...
+Analyzing: Galactica 1980 (1980) (10 files)...
+Analyzing: Game of Thrones (2011) (74 files)...
+Analyzing: Georgie & Mandy's First Marriage (2024) (2 files)...
+Analyzing: Gilligan's Island (1964) (135 files)...
+Analyzing: Girls (2012) (31 files)...
+Analyzing: Good Eats (1999) (214 files)...
+Analyzing: Good Omens (2019) (12 files)...
+Analyzing: Good Times (1974) (133 files)...
+Analyzing: Good Witch (2015) (85 files)...
+Analyzing: Gotham (2014) (98 files)...
+Analyzing: Grimm (2011) (123 files)...
+Analyzing: Hannah Montana (2006) (98 files)...
+Analyzing: Happy Days (1974) (14 files)...
+Analyzing: Happy Endings (2011) (56 files)...
+Analyzing: Haven (2010) (78 files)...
+Analyzing: Hawaii Five-0 (2010) (241 files)...
+Analyzing: Helix (2014) (19 files)...
+Analyzing: High Maintenance (2016) (25 files)...
+Analyzing: High Potential (2024) (20 files)...
+Analyzing: Hill Street Blues (1981) (191 files)...
+Analyzing: His Dark Materials (2019) (28 files)...
+Analyzing: Hogan's Heroes (1965) (167 files)...
+Analyzing: Home Improvement (1991) (203 files)...
+Analyzing: Hot in Cleveland (2010) (36 files)...
+Analyzing: House (2004) (179 files)...
+Analyzing: House of the Dragon (2022) (22 files)...
+Analyzing: How to Make It in America (2010) (16 files)...
+Analyzing: Humans (2015) (48 files)...
+Analyzing: Hung (2009) (30 files)...
+Analyzing: Hunter (1984) (146 files)...
+Analyzing: I Dream of Jeannie (1965) (79 files)...
+Analyzing: I'm Alan Partridge (1997) (12 files)...
+Analyzing: Impractical Jokers (2011) (205 files)...
+Analyzing: In Treatment (2008) (154 files)...
+Analyzing: In the Heat of the Night (1988) (2 files)...
+Analyzing: Industry (2020) (25 files)...
+Analyzing: Insecure (2016) (31 files)...
+Analyzing: Invasion (2021) (30 files)...
+Analyzing: It's Always Sunny in Philadelphia (2005) (171 files)...
+Analyzing: It's Not Easy Being Green (2006) (2 files)...
+Analyzing: JAG (1995) (226 files)...
+Analyzing: Jake 2.0 (2003) (16 files)...
+Analyzing: Julia (2022) (16 files)...
+Analyzing: Justified (2010) (66 files)...
+Analyzing: Kim's Convenience (2016) (65 files)...
+Analyzing: Knots Landing (1979) (325 files)...
+Analyzing: Landman (2024) (19 files)...
+Analyzing: Last Man Standing (2011) (216 files)...
+Analyzing: Law & Order (1990) (525 files)...
+Analyzing: Law & Order - Criminal Intent (2001) (194 files)...
+Analyzing: Law & Order - Organized Crime (2021) (103 files)...
+Analyzing: Law & Order - Special Victims Unit (1999) (445 files)...
+Analyzing: Law & Order - UK (2009) (31 files)...
+Analyzing: Letterkenny (2016) (58 files)...
+Analyzing: Line of Duty (2012) (36 files)...
+Analyzing: Loki (2021) (12 files)...
+Analyzing: Longmire (2012) (63 files)...
+Analyzing: Lost in Space (1965) (55 files)...
+Analyzing: Lost in Space (2018) (18 files)...
+Analyzing: Louie (2010) (47 files)...
+Analyzing: Lucifer (2016) (93 files)...
+Analyzing: Luck (2012) (9 files)...
+Analyzing: Luther (2010) (20 files)...
+Analyzing: M-A-S-H (1972) (256 files)...
+Analyzing: Married. with Children (1987) (222 files)...
+Analyzing: Marvel's Agent Carter (2015) (18 files)...
+Analyzing: Marvel's Agents of S.H.I.E.L.D. (2013) (136 files)...
+Analyzing: Maverick (1957) (109 files)...
+Analyzing: McHale's Navy (1962) (18 files)...
+Analyzing: MeatEater (2012) (91 files)...
+Analyzing: Men in Kilts - A Roadtrip with Sam and Graham (2021) (12 files)...
+Analyzing: Miami Vice (1984) (109 files)...
+Analyzing: Monk (2002) (125 files)...
+Analyzing: Monty Python's Flying Circus (1969) (45 files)...
+Analyzing: Moonhaven (2022) (4 files)...
+Analyzing: Mr Inbetween (2018) (39 files)...
+Analyzing: Mystery Science Theater 3000 (1989) (16 files)...
+Analyzing: NCIS (2003) (107 files)...
+Analyzing: Nancy Drew (2019) (38 files)...
+Analyzing: Nathan for You (2013) (24 files)...
+Analyzing: Never Have I Ever (2020) (40 files)...
+Analyzing: Night Court (1984) (272 files)...
+Analyzing: Night Court (2023) (21 files)...
+Analyzing: Nightmares & Dreamscapes - From the Stories of Stephen King (2006) (2 files)...
+Analyzing: Nikita (2010) (95 files)...
+Analyzing: Northern Exposure (1990) (135 files)...
+Analyzing: ONE PIECE (2023) (8 files)...
+Analyzing: Once Upon a Time (2011) (152 files)...
+Analyzing: Only Fools and Horses (1981) (31 files)...
+Analyzing: Our Planet (2019) (12 files)...
+Analyzing: Outlander (2014) (91 files)...
+Analyzing: Over the Garden Wall (2014) (10 files)...
+Analyzing: Pan Am (2011) (5 files)...
+Analyzing: Panchayat (2020) (32 files)...
+Analyzing: Parks and Recreation (2009) (122 files)...
+Analyzing: Party Down (2009) (10 files)...
+Analyzing: Peacemaker (2022) (16 files)...
+Analyzing: Peaky Blinders (2013) (36 files)...
+Analyzing: Peep Show (2003) (13 files)...
+Analyzing: Penn & Teller - Bullshit! (2003) (87 files)...
+Analyzing: Penny Dreadful (2014) (27 files)...
+Analyzing: Percy Jackson and the Olympians (2023) (15 files)...
+Analyzing: Perfect Strangers (1986) (150 files)...
+Analyzing: Philip Marlowe, Private Eye (1983) (5 files)...
+Analyzing: Physical (2021) (30 files)...
+Analyzing: Planet Earth (2006) (11 files)...
+Analyzing: Planet Earth II (2016) (6 files)...
+Analyzing: Poh & Co (2015) (19 files)...
+Analyzing: Poh's Kitchen (2010) (59 files)...
+Analyzing: Poker Face (2023) (13 files)...
+Analyzing: Pushing Daisies (2007) (13 files)...
+Analyzing: QI (2003) (189 files)...
+Analyzing: Ray Donovan (2013) (81 files)...
+Analyzing: Red Dwarf (1988) (61 files)...
+Analyzing: Relic Hunter (1999) (44 files)...
+Analyzing: Reno 911! (2003) (117 files)...
+Analyzing: Resident Alien (2021) (44 files)...
+Analyzing: Revolution (2012) (42 files)...
+Analyzing: Rome (2005) (22 files)...
+Analyzing: Rules of Engagement (2007) (201 files)...
+Analyzing: Sabrina, The Teenage Witch (1996) (163 files)...
+Analyzing: Sanctuary (2008) (92 files)...
+Analyzing: Schitt's Creek (2015) (77 files)...
+Analyzing: Scooby-Doo and Guess Who! (2019) (38 files)...
+Analyzing: Scrubs (2001) (77 files)...
+Analyzing: Sea Hunt (1958) (1 files)...
+Analyzing: Secret Diary of a Call Girl (2007) (32 files)...
+Analyzing: Severance (2022) (20 files)...
+Analyzing: Sex and the City (1998) (43 files)...
+Analyzing: Shifting Gears (2025) (15 files)...
+Analyzing: Shining Vale (2022) (16 files)...
+Analyzing: Shrinking (2023) (22 files)...
+Analyzing: Silicon Valley (2013) (45 files)...
+Analyzing: Six Feet Under (2001) (63 files)...
+Analyzing: Sliders (1995) (86 files)...
+Analyzing: Slow Horses (2022) (30 files)...
+Analyzing: Smallville (2001) (240 files)...
+Analyzing: Space - 1999 (1975) (90 files)...
+Analyzing: Spaced (1999) (1 files)...
+Analyzing: Spartacus (2010) (33 files)...
+Analyzing: Star Trek (1966) (106 files)...
+Analyzing: Star Trek - Deep Space Nine (1993) (155 files)...
+Analyzing: Star Trek - Discovery (2017) (66 files)...
+Analyzing: Star Trek - Enterprise (2001) (98 files)...
+Analyzing: Star Trek - The Next Generation (1987) (151 files)...
+Analyzing: Star Trek - Voyager (1995) (2 files)...
+Analyzing: Stargate Atlantis (2004) (100 files)...
+Analyzing: Stargate SG-1 (1997) (217 files)...
+Analyzing: Stargate Universe (2009) (41 files)...
+Analyzing: Stargirl (2020) (39 files)...
+Analyzing: Succession (2018) (39 files)...
+Analyzing: Supergirl (2015) (126 files)...
+Analyzing: Superman & Lois (2021) (53 files)...
+Analyzing: Taskmaster (2015) (149 files)...
+Analyzing: Taxi (1978) (138 files)...
+Analyzing: Ted Lasso (2020) (35 files)...
+Analyzing: Tenacious D (1997) (3 files)...
+Analyzing: The 100 (2014) (100 files)...
+Analyzing: The A-Team (1983) (108 files)...
+Analyzing: The Agency (2024) (10 files)...
+Analyzing: The Americans (2013) (75 files)...
+Analyzing: The Andy Griffith Show (1960) (236 files)...
+Analyzing: The Beverly Hillbillies (1962) (55 files)...
+Analyzing: The Big Bang Theory (2007) (280 files)...
+Analyzing: The Blacklist (2013) (218 files)...
+Analyzing: The Bold Type (2017) (52 files)...
+Analyzing: The Boys (2019) (33 files)...
+Analyzing: The Brady Bunch (1969) (91 files)...
+Analyzing: The Bureau (2015) (28 files)...
+Analyzing: The Continental (2023) (3 files)...
+Analyzing: The Corner (2000) (6 files)...
+Analyzing: The Dead Zone (2002) (33 files)...
+Analyzing: The Defiant Ones (2017) (2 files)...
+Analyzing: The Deuce (2017) (25 files)...
+Analyzing: The Drew Carey Show (1995) (175 files)...
+Analyzing: The Dukes of Hazzard (1979) (141 files)...
+Analyzing: The Endgame (2022) (10 files)...
+Analyzing: The Eric Andre Show (2012) (61 files)...
+Analyzing: The Expanse (2015) (62 files)...
+Analyzing: The Falcon and The Winter Soldier (2021) (6 files)...
+Analyzing: The Family Man (2019) (26 files)...
+Analyzing: The Flash (2014) (184 files)...
+Analyzing: The Flight Attendant (2020) (16 files)...
+Analyzing: The Following (2013) (45 files)...
+Analyzing: The Gilded Age (2022) (25 files)...
+Analyzing: The Golden Girls (1985) (133 files)...
+Analyzing: The Good Doctor (2017) (127 files)...
+Analyzing: The Good Place (2016) (32 files)...
+Analyzing: The Good Wife (2009) (156 files)...
+Analyzing: The Grand Tour (2016) (44 files)...
+Analyzing: The Green Planet (2022) (5 files)...
+Analyzing: The IT Crowd (2006) (24 files)...
+Analyzing: The Jinx (2015) (5 files)...
+Analyzing: The Last of Us (2023) (16 files)...
+Analyzing: The Layover (2011) (10 files)...
+Analyzing: The Leftovers (2014) (28 files)...
+Analyzing: The Librarians (2014) (48 files)...
+Analyzing: The Love Boat (1977) (245 files)...
+Analyzing: The Mandalorian (2019) (32 files)...
+Analyzing: The Marvelous Mrs. Maisel (2017) (48 files)...
+Analyzing: The Mind of the Married Man (2001) (10 files)...
+Analyzing: The Morning Show (2019) (40 files)...
+Analyzing: The Naked Director (2019) (16 files)...
+Analyzing: The Nanny (1993) (124 files)...
+Analyzing: The Office (2001) (12 files)...
+Analyzing: The Office (US) (2005) (188 files)...
+Analyzing: The Orville (2017) (36 files)...
+Analyzing: The Pacific (2010) (10 files)...
+Analyzing: The Pitt (2025) (16 files)...
+Analyzing: The Rehearsal (2022) (6 files)...
+Analyzing: The Rockford Files (1974) (125 files)...
+Analyzing: The Rookie (2018) (126 files)...
+Analyzing: The Santa Clauses (2022) (24 files)...
+Analyzing: The Sarah Jane Adventures (2007) (53 files)...
+Analyzing: The Sopranos (1999) (96 files)...
+Analyzing: The Suite Life of Zack & Cody (2005) (130 files)...
+Analyzing: The Suite Life on Deck (2008) (138 files)...
+Analyzing: The Thick of It (2005) (21 files)...
+Analyzing: The Thundermans (2013) (98 files)...
+Analyzing: The Triangle (2005) (3 files)...
+Analyzing: The Walking Dead (2010) (169 files)...
+Analyzing: The West Wing (1999) (154 files)...
+Analyzing: The White Lotus (2021) (94 files)...
+Analyzing: The Wild Wild West (1965) (100 files)...
+Analyzing: The Witcher (2019) (19 files)...
+Analyzing: The Wonder Years (1988) (139 files)...
+Analyzing: The X-Files (1993) (237 files)...
+Analyzing: This Is Us (2016) (106 files)...
+Analyzing: Three's Company (1977) (174 files)...
+Analyzing: Through the Wormhole (2010) (60 files)...
+Analyzing: Togetherness (2015) (16 files)...
+Analyzing: Top Gear (2002) (197 files)...
+Analyzing: Torchwood (2006) (41 files)...
+Analyzing: Travelers (2016) (34 files)...
+Analyzing: Treme (2010) (33 files)...
+Analyzing: True Blood (2008) (80 files)...
+Analyzing: True Detective (2014) (45 files)...
+Analyzing: Tulsa King (2022) (29 files)...
+Analyzing: Twin Peaks (1990) (48 files)...
+Analyzing: UFO (1970) (26 files)...
+Analyzing: Under the Dome (2013) (38 files)...
+Analyzing: Upstairs Downstairs (2010) (9 files)...
+Analyzing: V (2009) (26 files)...
+Analyzing: VICE (2013) (90 files)...
+Analyzing: Veep (2012) (65 files)...
+Analyzing: Vice Principals (2016) (27 files)...
+Analyzing: WandaVision (2021) (9 files)...
+Analyzing: Warehouse 13 (2009) (64 files)...
+Analyzing: Watchmen (2019) (9 files)...
+Analyzing: Wednesday (2022) (16 files)...
+Analyzing: Weeds (2005) (101 files)...
+Analyzing: Westworld (2016) (46 files)...
+Analyzing: What We Do in the Shadows (2019) (61 files)...
+Analyzing: Whose Line Is It Anyway! (US) (1998) (214 files)...
+Analyzing: Why Women Kill (2019) (20 files)...
+Analyzing: Witches of East End (2013) (13 files)...
+Analyzing: Wizards of Waverly Place (2007) (106 files)...
+Analyzing: Yellowstone (2018) (50 files)...
+Analyzing: Yes Minister (1980) (13 files)...
+Analyzing: Yes, Prime Minister (1986) (16 files)...
+Analyzing: Young Sheldon (2017) (141 files)...
+Analyzing: iZombie (2015) (82 files)...
+Analyzing: seaQuest DSV (1993) (58 files)...
+
+============================================================
+MISSING MEDIA SCAN RESULTS
+============================================================
+
+TV SHOWS:
+  Scanned: 385 shows
+  With missing episodes: 161
+
+
+  [MISSING] 1000 Ways to Die (2008):
+    Season 3: Missing episodes 37-38
+    Season 4: Missing episodes 1-8
+    Season 5: Missing episodes 1
+  [OK] 1883 (2021): Complete
+  [OK] 1923 (2022): Complete
+  [OK] 2 Broke Girls (2011): Complete
+  [OK] 7 Deadly Sins (2014): Complete
+  [OK] A Cook's Tour (2002): Complete
+  [OK] A Discovery of Witches (2018): Complete
+  [OK] Action (1999): Complete
+  [OK] Adam & PohÆs Great Australian Bites (2023): Complete
+  [OK] Adam and Poh's Malaysia in Australia (2021): Complete
+
+  [MISSING] Airwolf (1984):
+    Season 3: Missing episodes 7, 12, 16, 21-22
+
+  [MISSING] Alice (1976):
+    Season 1: Missing episodes 1-24
+    Season 2: Missing episodes 1-24
+    Season 3: Missing episodes 18
+    Season 4: Missing episodes 20, 23
+    Season 6: Missing episodes 1-24
+    Season 7: Missing episodes 1-23
+    Season 8: Missing episodes 1-23
+
+  [MISSING] All in the Family (1971):
+    Season 1: Missing episodes 12
+    Season 5: Missing episodes 25
+    Season 9: Missing episodes 26-27
+  [OK] Ally McBeal (1997): Complete
+
+  [MISSING] American Chopper (2003):
+    Season 2: Missing episodes 24-28
+    Season 3: Missing episodes 25-37
+    Season 4: Missing episodes 8, 10, 15
+    Season 6: Missing episodes 5
+    Season 8: Missing episodes 2
+  [OK] American Crime Story (2016): Complete
+  [OK] Angel (1999): Complete
+  [OK] Angry Boys (2011): Complete
+  [OK] Anne Rice's Mayfair Witches (2023): Complete
+  [OK] Another Period (2015): Complete
+
+  [MISSING] Anthony Bourdain - No Reservations (2005):
+    Season 1: Missing episodes 1-9
+    Season 2: Missing episodes 13
+    Season 3: Missing episodes 1-15
+    Season 4: Missing episodes 1-20
+    Season 5: Missing episodes 3, 14
+    Season 6: Missing episodes 10
+  [OK] Anthony Bourdain - Parts Unknown (2013): Complete
+
+  [MISSING] Apocalypse - World War II (2009):
+    Season 1: Missing episodes 5
+  [OK] Ark II (1976): Complete
+  [OK] Around the World in 80 Days (2021): Complete
+  [OK] Arrested Development (2003): Complete
+  [OK] Arrow (2012): Complete
+  [OK] Ash vs Evil Dead (2015): Complete
+  [OK] Atlanta (2016): Complete
+  [OK] Band of Brothers (2001): Complete
+  [OK] Banshee (2013): Complete
+
+  [MISSING] Battlestar Galactica (1978):
+    Season 2: Missing episodes 1-20
+    Season 3: Missing episodes 1-20
+    Season 4: Missing episodes 1-20
+  [OK] Battlestar Galactica (2003): Complete
+
+  [MISSING] Below Deck (2013):
+    Season 1: Missing episodes 3
+
+  [MISSING] Below Deck Down Under (2022):
+    Season 4: Missing episodes 1
+
+  [MISSING] Below Deck Mediterranean (2016):
+    Season 10: Missing episodes 13-18
+
+  [MISSING] Below Deck Sailing Yacht (2020):
+    Season 5: Missing episodes 12-16
+  [OK] Better Call Saul (2015): Complete
+  [OK] Bewitched (1964): Complete
+  [OK] Big Little Lies (2017): Complete
+  [OK] Big Love (2006): Complete
+  [OK] Black Mirror (2011): Complete
+  [OK] Black Sails (2014): Complete
+  [OK] Blood Ties (2007): Complete
+  [OK] Blue Planet II (2017): Complete
+  [OK] Boardwalk Empire (2010): Complete
+
+  [MISSING] Bonanza (1959):
+    Season 6: Missing episodes 1-34
+  [OK] Bones (2005): Complete
+  [OK] Breaking Bad (2008): Complete
+
+  [MISSING] Brilliant Minds (2024):
+    Season 2: Missing episodes 1-2, 7-15
+  [OK] Brooklyn Nine-Nine (2013): Complete
+  [OK] Buck Rogers in the 25th Century (1979): Complete
+  [OK] Buffy the Vampire Slayer (1997): Complete
+  [OK] CSI - Crime Scene Investigation (2000): Complete
+  [OK] CSI - Miami (2002): Complete
+  [OK] CSI - NY (2004): Complete
+  [OK] Caprica (2010): Complete
+  [OK] Cashmere Mafia (2008): Complete
+  [OK] Chappelle's Show (2003): Complete
+
+  [MISSING] Charlie's Angels (1976):
+    Season 2: Missing episodes 1-2
+    Season 5: Missing episodes 1-2
+  [OK] Cheers (1982): Complete
+
+  [MISSING] Chef's Table (2015):
+    Season 2: Missing episodes 1-6
+  [OK] Chilling Adventures of Sabrina (2018): Complete
+  [OK] Chuck (2007): Complete
+  [OK] Clarkson's Farm (2021): Complete
+  [OK] Community (2009): Complete
+  [OK] Cosmos (2014): Complete
+
+  [MISSING] Coupling (2000):
+    Season 2: Missing episodes 1-3, 5-9
+    Season 3: Missing episodes 1-7
+    Season 4: Missing episodes 1-6
+
+  [MISSING] Covert Affairs (2010):
+    Season 3: Missing episodes 1
+    Season 4: Missing episodes 1
+  [OK] DC's Legends of Tomorrow (2016): Complete
+
+  [MISSING] Dallas (1978):
+    Season 5: Missing episodes 1-26
+    Season 14: Missing episodes 22-23
+  [OK] Dark (2017): Complete
+
+  [MISSING] Dark Matter (2024):
+    Season 1: Missing episodes 3
+  [OK] Das Boot (2018): Complete
+
+  [MISSING] Deadliest Catch (2005):
+    Season 6: Missing episodes 16
+    Season 21: Missing episodes 15-16
+  [OK] Deadwood (2004): Complete
+
+  [MISSING] Def Comedy Jam (1992):
+    Season 5: Missing episodes 1-3, 8, 10, 12
+    Season 10: Missing episodes 1-11
+    Season 11: Missing episodes 1-10
+  [OK] Dekalog (1989): Complete
+  [OK] Derry Girls (2018): Complete
+  [OK] Detectorists (2014): Complete
+  [OK] Dexter (2006): Complete
+  [OK] Dexter - New Blood (2021): Complete
+  [OK] Dexter - Original Sin (2024): Complete
+  [OK] Dexter - Resurrection (2025): Complete
+
+  [MISSING] Dirt (2007):
+    Season 1: Missing episodes 10, 13
+
+  [MISSING] Dirty Jobs (2005):
+    Season 1: Missing episodes 7-13
+    Season 2: Missing episodes 20
+    Season 4: Missing episodes 22-26
+    Season 5: Missing episodes 20-23
+    Season 6: Missing episodes 10, 12-14, 16-17, 19-22
+    Season 7: Missing episodes 5-10
+    Season 8: Missing episodes 5-11
+    Season 11: Missing episodes 1-8
+  [OK] Dirty Sexy Money (2007): Complete
+
+  [MISSING] Divorce (2016):
+    Season 3: Missing episodes 1-6
+
+  [MISSING] Doctor Who (1963):
+    Season 1: Missing episodes 4, 7-13
+    Season 2: Missing episodes 5
+    Season 3: Missing episodes 1-13
+    Season 4: Missing episodes 1-13
+    Season 8: Missing episodes 1-12
+    Season 10: Missing episodes 1-10, 12
+    Season 12: Missing episodes 1-10
+  [OK] Doctor Who (2005): Complete
+
+  [MISSING] Doctor Who (2023):
+    Season 1: Missing episodes 5, 9-13
+    Season 2: Missing episodes 1-13
+    Season 3: Missing episodes 1-13
+    Season 4: Missing episodes 1-13
+    Season 5: Missing episodes 1-13
+    Season 6: Missing episodes 1-13
+    Season 7: Missing episodes 1-13
+    Season 8: Missing episodes 1-12
+    Season 9: Missing episodes 1-12
+    Season 10: Missing episodes 1-12
+    Season 11: Missing episodes 1-10
+    Season 12: Missing episodes 1-10
+    Season 13: Missing episodes 1-6
+  [OK] Downton Abbey (2010): Complete
+
+  [MISSING] Dune (2000):
+    Season 1: Missing episodes 4-6
+  [OK] ER (1994): Complete
+
+  [MISSING] Earth (2023):
+    Season 1: Missing episodes 4-5
+  [OK] Eastbound & Down (2009): Complete
+  [OK] Elementary (2012): Complete
+
+  [MISSING] Elvira's Movie Macabre (1981):
+    Season 1: Missing episodes 1-2, 4-8, 10-27, 29-35, 37-46
+    Season 2: Missing episodes 1-23, 25-31
+    Season 3: Missing episodes 2-5, 7, 9-15, 17-29
+    Season 4: Missing episodes 1-2, 4-13
+    Season 5: Missing episodes 1-20
+
+  [MISSING] Emeril Live (1997):
+    Season 1: Missing episodes 1-82
+    Season 2: Missing episodes 1-61, 63, 65, 71
+    Season 3: Missing episodes 2, 4, 10, 20, 24, 35, 40-42, 44, 47, 49-51, 54-55, 57-59, 65, 69-76
+    Season 5: Missing episodes 1
+    Season 8: Missing episodes 1-4
+    Season 9: Missing episodes 1-2, 6, 10, 13, 15
+    Season 10: Missing episodes 4-5, 9-10, 12, 16, 18, 27, 29-30, 33, 35-76
+    Season 11: Missing episodes 2
+    Season 12: Missing episodes 1-3
+    Season 13: Missing episodes 1, 3
+  [OK] Endeavour (2013): Complete
+  [OK] Entourage (2004): Complete
+
+  [MISSING] Escape to the ChΓteau (2016):
+    Season 1: Missing episodes 4-6
+
+  [MISSING] Eureka (2006):
+    Season 5: Missing episodes 4, 9
+  [OK] Everwood (2002): Complete
+  [OK] Everybody Loves Raymond (1996): Complete
+  [OK] Evil (2019): Complete
+  [OK] Extras (2005): Complete
+
+  [MISSING] FBI (2018):
+    Season 8: Missing episodes 4-11
+
+  [MISSING] Fallout (2024):
+    Season 2: Missing episodes 6-8
+  [OK] Family Tree (2013): Complete
+  [OK] Fargo (2014): Complete
+  [OK] Fawlty Towers (1975): Complete
+  [OK] Firefly (2002): Complete
+  [OK] Fixer Upper - Colorado Mountain House (2025): Complete
+
+  [MISSING] Fixer Upper - The Castle (2022):
+    Season 1: Missing episodes 1, 6
+  [OK] Flight of the Conchords (2007): Complete
+  [OK] Flipper (1964): Complete
+  [OK] Formula 1 - Drive to Survive (2019): Complete
+
+  [MISSING] Foyle's War (2002):
+    Season 1: Missing episodes 1-4
+    Season 2: Missing episodes 1-4
+    Season 3: Missing episodes 1-3
+    Season 4: Missing episodes 1-2
+    Season 5: Missing episodes 1-2
+    Season 9: Missing episodes 1-3
+
+  [MISSING] Fraggle Rock (1983):
+    Season 4: Missing episodes 1-2
+  [OK] Freaks and Geeks (1999): Complete
+  [OK] From the Earth to the Moon (1998): Complete
+  [OK] Galactica 1980 (1980): Complete
+  [OK] Game of Thrones (2011): Complete
+
+  [MISSING] Georgie & Mandy's First Marriage (2024):
+    Season 1: Missing episodes 1-22
+    Season 2: Missing episodes 3-11
+  [OK] Gilligan's Island (1964): Complete
+
+  [MISSING] Girls (2012):
+    Season 2: Missing episodes 1-10
+    Season 4: Missing episodes 1-10
+    Season 5: Missing episodes 1-10
+    Season 6: Missing episodes 4
+
+  [MISSING] Good Eats (1999):
+    Season 2: Missing episodes 14
+    Season 7: Missing episodes 1-6
+    Season 9: Missing episodes 10, 15, 22
+    Season 10: Missing episodes 17-20
+    Season 11: Missing episodes 1-14, 16-20
+    Season 14: Missing episodes 1-8, 10-16, 18-19, 21-22
+    Season 15: Missing episodes 13
+  [OK] Good Omens (2019): Complete
+
+  [MISSING] Good Times (1974):
+    Season 6: Missing episodes 1-24
+  [OK] Good Witch (2015): Complete
+
+  [MISSING] Gotham (2014):
+    Season 5: Missing episodes 1
+  [OK] Grimm (2011): Complete
+
+  [MISSING] Hannah Montana (2006):
+    Season 3: Missing episodes 31
+
+  [MISSING] Happy Days (1974):
+    Season 1: Missing episodes 1-16
+    Season 2: Missing episodes 3, 7, 9, 13, 17, 19-21, 23
+    Season 3: Missing episodes 1-23
+    Season 4: Missing episodes 1-24
+    Season 5: Missing episodes 1-26
+    Season 6: Missing episodes 1-27
+    Season 7: Missing episodes 1-25
+    Season 8: Missing episodes 1-22
+    Season 9: Missing episodes 1-22
+    Season 10: Missing episodes 1-22
+    Season 11: Missing episodes 1-22
+
+  [MISSING] Happy Endings (2011):
+    Season 3: Missing episodes 8
+  [OK] Haven (2010): Complete
+  [OK] Hawaii Five-0 (2010): Complete
+
+  [MISSING] Helix (2014):
+    Season 1: Missing episodes 1-3, 5, 7-8, 11
+
+  [MISSING] High Maintenance (2016):
+    Season 2: Missing episodes 1-2, 4-10
+
+  [MISSING] High Potential (2024):
+    Season 2: Missing episodes 8-15
+  [OK] Hill Street Blues (1981): Complete
+
+  [MISSING] His Dark Materials (2019):
+    Season 2: Missing episodes 2
+
+  [MISSING] Hogan's Heroes (1965):
+    Season 5: Missing episodes 4
+  [OK] Home Improvement (1991): Complete
+
+  [MISSING] Hot in Cleveland (2010):
+    Season 2: Missing episodes 1-22
+    Season 4: Missing episodes 1-24
+    Season 5: Missing episodes 1-24
+    Season 6: Missing episodes 1-2, 4-24
+  [OK] House (2004): Complete
+
+  [MISSING] House of the Dragon (2022):
+    Season 3: Missing episodes 1-8
+  [OK] How to Make It in America (2010): Complete
+  [OK] Humans (2015): Complete
+  [OK] Hung (2009): Complete
+  [OK] Hunter (1984): Complete
+
+  [MISSING] I Dream of Jeannie (1965):
+    Season 1: Missing episodes 1-6, 8-12, 14-19, 22-25, 28-30
+    Season 3: Missing episodes 2-7, 9-14, 16-24, 26
+    Season 4: Missing episodes 1-6, 9, 13-14, 20, 22-26
+  [OK] I'm Alan Partridge (1997): Complete
+
+  [MISSING] Impractical Jokers (2011):
+    Season 1: Missing episodes 1-2, 9-10, 16
+    Season 2: Missing episodes 2, 10-15, 17, 19-21, 23-24, 26-28
+    Season 3: Missing episodes 1-31
+    Season 6: Missing episodes 19-20
+    Season 8: Missing episodes 26
+    Season 10: Missing episodes 2, 7-8, 11, 18-19
+    Season 11: Missing episodes 2-3, 6, 8-15, 17-18
+    Season 12: Missing episodes 7, 10-13
+  [OK] In Treatment (2008): Complete
+
+  [MISSING] In the Heat of the Night (1988):
+    Season 1: Missing episodes 1-2, 5-8
+    Season 2: Missing episodes 1-22
+    Season 3: Missing episodes 1-22
+    Season 4: Missing episodes 1-22
+    Season 5: Missing episodes 1-22
+    Season 6: Missing episodes 1-22
+    Season 7: Missing episodes 1-24
+    Season 8: Missing episodes 1-4
+
+  [MISSING] Industry (2020):
+    Season 4: Missing episodes 2-8
+
+  [MISSING] Insecure (2016):
+    Season 3: Missing episodes 1-6, 8
+    Season 5: Missing episodes 1-3, 5-7, 9
+  [OK] Invasion (2021): Complete
+
+  [MISSING] It's Always Sunny in Philadelphia (2005):
+    Season 17: Missing episodes 1-3, 5-8
+
+  [MISSING] It's Not Easy Being Green (2006):
+    Season 1: Missing episodes 2-6
+    Season 2: Missing episodes 1-8
+    Season 3: Missing episodes 1-8
+  [OK] JAG (1995): Complete
+  [OK] Jake 2.0 (2003): Complete
+
+  [MISSING] Julia (2022):
+    Season 1: Missing episodes 9-30
+    Season 2: Missing episodes 9-30
+    Season 3: Missing episodes 1-26
+
+  [MISSING] Justified (2010):
+    Season 3: Missing episodes 1-2, 4-13
+    Season 6: Missing episodes 1-13
+  [OK] Kim's Convenience (2016): Complete
+
+  [MISSING] Knots Landing (1979):
+    Season 14: Missing episodes 1-19
+
+  [MISSING] Landman (2024):
+    Season 2: Missing episodes 10
+  [OK] Last Man Standing (2011): Complete
+
+  [MISSING] Law & Order (1990):
+    Season 23: Missing episodes 4, 13
+    Season 25: Missing episodes 1-2, 6-11
+
+  [MISSING] Law & Order - Criminal Intent (2001):
+    Season 8: Missing episodes 8
+  [OK] Law & Order - Organized Crime (2021): Complete
+
+  [MISSING] Law & Order - Special Victims Unit (1999):
+    Season 2: Missing episodes 1-21
+    Season 3: Missing episodes 1-23
+    Season 4: Missing episodes 1-25
+    Season 6: Missing episodes 1-23
+    Season 8: Missing episodes 1-22
+    Season 9: Missing episodes 1-19
+    Season 27: Missing episodes 6-12
+
+  [MISSING] Law & Order - UK (2009):
+    Season 1: Missing episodes 1-7
+    Season 3: Missing episodes 1-7
+    Season 8: Missing episodes 1-8
+
+  [MISSING] Letterkenny (2016):
+    Season 7: Missing episodes 1-6
+    Season 8: Missing episodes 1-7
+    Season 9: Missing episodes 2
+    Season 11: Missing episodes 3-4, 7
+
+  [MISSING] Line of Duty (2012):
+    Season 3: Missing episodes 1-6
+  [OK] Loki (2021): Complete
+  [OK] Longmire (2012): Complete
+
+  [MISSING] Lost in Space (1965):
+    Season 2: Missing episodes 11-30
+    Season 3: Missing episodes 9-24
+
+  [MISSING] Lost in Space (2018):
+    Season 1: Missing episodes 6, 11-29
+    Season 2: Missing episodes 5, 11-30
+    Season 3: Missing episodes 1-24
+
+  [MISSING] Louie (2010):
+    Season 4: Missing episodes 1-14
+  [OK] Lucifer (2016): Complete
+  [OK] Luck (2012): Complete
+  [OK] Luther (2010): Complete
+  [OK] M-A-S-H (1972): Complete
+
+  [MISSING] Married. with Children (1987):
+    Season 1: Missing episodes 1-5, 7-13
+    Season 10: Missing episodes 1-19, 21-26
+  [OK] Marvel's Agent Carter (2015): Complete
+  [OK] Marvel's Agents of S.H.I.E.L.D. (2013): Complete
+
+  [MISSING] Maverick (1957):
+    Season 2: Missing episodes 23
+    Season 4: Missing episodes 10
+    Season 5: Missing episodes 1-13
+
+  [MISSING] McHale's Navy (1962):
+    Season 1: Missing episodes 1-36
+    Season 2: Missing episodes 1-2, 8-19, 24-36
+    Season 3: Missing episodes 1, 3-4, 6-16, 24-36
+    Season 4: Missing episodes 1-30
+
+  [MISSING] MeatEater (2012):
+    Season 1: Missing episodes 10
+    Season 3: Missing episodes 3
+    Season 5: Missing episodes 1-16
+    Season 6: Missing episodes 1-16
+    Season 7: Missing episodes 17
+    Season 9: Missing episodes 6-10
+    Season 10: Missing episodes 6-10
+    Season 11: Missing episodes 6-8
+    Season 12: Missing episodes 6
+    Season 13: Missing episodes 1-7
+  [OK] Men in Kilts - A Roadtrip with Sam and Graham (2021): Complete
+
+  [MISSING] Miami Vice (1984):
+    Season 2: Missing episodes 18
+  [OK] Monk (2002): Complete
+  [OK] Monty Python's Flying Circus (1969): Complete
+
+  [MISSING] Moonhaven (2022):
+    Season 1: Missing episodes 1-2
+  [OK] Mr Inbetween (2018): Complete
+
+  [MISSING] Mystery Science Theater 3000 (1989):
+    Season 1: Missing episodes 1-13
+    Season 2: Missing episodes 1-13
+    Season 3: Missing episodes 1-24
+    Season 4: Missing episodes 1-24
+    Season 5: Missing episodes 1-24
+    Season 6: Missing episodes 1-24
+    Season 7: Missing episodes 1-6
+    Season 8: Missing episodes 1-22
+    Season 9: Missing episodes 1-13
+    Season 10: Missing episodes 1-13
+
+  [MISSING] NCIS (2003):
+    Season 1: Missing episodes 1-23
+    Season 2: Missing episodes 1-23
+    Season 3: Missing episodes 1-24
+    Season 4: Missing episodes 1-24
+    Season 5: Missing episodes 1-19
+    Season 6: Missing episodes 1-25
+    Season 7: Missing episodes 1-24
+    Season 8: Missing episodes 1-24
+    Season 9: Missing episodes 1-24
+    Season 10: Missing episodes 1-24
+    Season 11: Missing episodes 1-24
+    Season 12: Missing episodes 1-24
+    Season 13: Missing episodes 1-24
+    Season 14: Missing episodes 1-24
+    Season 15: Missing episodes 1-24
+    Season 16: Missing episodes 1-24
+    Season 20: Missing episodes 4-5, 9, 17, 20
+    Season 23: Missing episodes 4-12
+
+  [MISSING] Nancy Drew (2019):
+    Season 1: Missing episodes 1-15, 17
+    Season 2: Missing episodes 2-3, 6-8, 13-15
+
+  [MISSING] Nathan for You (2013):
+    Season 4: Missing episodes 1-7
+  [OK] Never Have I Ever (2020): Complete
+
+  [MISSING] Night Court (1984):
+    Season 5: Missing episodes 1-4
+
+  [MISSING] Night Court (2023):
+    Season 2: Missing episodes 1-11, 14-22
+    Season 3: Missing episodes 1-3, 5, 7-8, 10-22
+    Season 4: Missing episodes 1-22
+    Season 5: Missing episodes 1-22
+    Season 6: Missing episodes 1-22
+    Season 7: Missing episodes 1-24
+    Season 8: Missing episodes 1-24
+    Season 9: Missing episodes 1-22
+
+  [MISSING] Nightmares & Dreamscapes - From the Stories of Stephen King (2006):
+    Season 1: Missing episodes 1-4, 6, 8
+  [OK] Nikita (2010): Complete
+  [OK] Northern Exposure (1990): Complete
+
+  [MISSING] ONE PIECE (2023):
+    Season 1: Missing episodes 9-61
+    Season 2: Missing episodes 1-16
+    Season 3: Missing episodes 1-14
+    Season 4: Missing episodes 1-39
+    Season 5: Missing episodes 1-13
+    Season 6: Missing episodes 1-52
+    Season 7: Missing episodes 1-33
+    Season 8: Missing episodes 1-35
+    Season 9: Missing episodes 1-73
+    Season 10: Missing episodes 1-45
+    Season 11: Missing episodes 1-26
+    Season 12: Missing episodes 1-14
+    Season 13: Missing episodes 1-101
+    Season 14: Missing episodes 1-58
+    Season 15: Missing episodes 1-62
+    Season 16: Missing episodes 1-50
+    Season 17: Missing episodes 1-56
+    Season 18: Missing episodes 1-55
+    Season 19: Missing episodes 1-74
+    Season 20: Missing episodes 1-14
+    Season 21: Missing episodes 1-197
+    Season 22: Missing episodes 1-67
+  [OK] Once Upon a Time (2011): Complete
+
+  [MISSING] Only Fools and Horses (1981):
+    Season 3: Missing episodes 1-7
+    Season 6: Missing episodes 1-6
+    Season 7: Missing episodes 1
+  [OK] Our Planet (2019): Complete
+
+  [MISSING] Outlander (2014):
+    Season 8: Missing episodes 1
+  [OK] Over the Garden Wall (2014): Complete
+
+  [MISSING] Pan Am (2011):
+    Season 1: Missing episodes 1-9
+  [OK] Panchayat (2020): Complete
+  [OK] Parks and Recreation (2009): Complete
+
+  [MISSING] Party Down (2009):
+    Season 2: Missing episodes 1-10
+    Season 3: Missing episodes 1-6
+  [OK] Peacemaker (2022): Complete
+  [OK] Peaky Blinders (2013): Complete
+
+  [MISSING] Peep Show (2003):
+    Season 1: Missing episodes 1-6
+    Season 2: Missing episodes 1-6
+    Season 3: Missing episodes 1-6
+    Season 4: Missing episodes 1-6
+    Season 5: Missing episodes 1-6
+    Season 7: Missing episodes 1
+    Season 8: Missing episodes 1-6
+    Season 9: Missing episodes 1-3, 6
+
+  [MISSING] Penn & Teller - Bullshit! (2003):
+    Season 3: Missing episodes 13
+    Season 7: Missing episodes 10
+  [OK] Penny Dreadful (2014): Complete
+
+  [MISSING] Percy Jackson and the Olympians (2023):
+    Season 2: Missing episodes 8
+  [OK] Perfect Strangers (1986): Complete
+
+  [MISSING] Philip Marlowe, Private Eye (1983):
+    Season 2: Missing episodes 1-6
+  [OK] Physical (2021): Complete
+  [OK] Planet Earth (2006): Complete
+  [OK] Planet Earth II (2016): Complete
+  [OK] Poh & Co (2015): Complete
+  [OK] Poh's Kitchen (2010): Complete
+
+  [MISSING] Poker Face (2023):
+    Season 2: Missing episodes 1-9
+
+  [MISSING] Pushing Daisies (2007):
+    Season 1: Missing episodes 1-9
+
+  [MISSING] QI (2003):
+    Season 1: Missing episodes 1-12
+    Season 2: Missing episodes 1-12
+    Season 3: Missing episodes 1-12
+    Season 4: Missing episodes 13
+    Season 5: Missing episodes 1-2, 4-13
+    Season 6: Missing episodes 1-12
+    Season 7: Missing episodes 1-18
+    Season 8: Missing episodes 17
+    Season 9: Missing episodes 4
+    Season 10: Missing episodes 17
+    Season 11: Missing episodes 17-18
+    Season 12: Missing episodes 1-18
+    Season 13: Missing episodes 1-7, 10-13, 15-17
+    Season 14: Missing episodes 2-5, 7-8, 10-16
+    Season 19: Missing episodes 15-16
+    Season 20: Missing episodes 15-16
+    Season 21: Missing episodes 1-17
+    Season 22: Missing episodes 1-6, 8-16
+    Season 23: Missing episodes 1-12
+
+  [MISSING] Ray Donovan (2013):
+    Season 5: Missing episodes 1-3, 5-11
+    Season 7: Missing episodes 1-2, 5
+
+  [MISSING] Red Dwarf (1988):
+    Season 1: Missing episodes 1-6
+    Season 9: Missing episodes 1-3
+
+  [MISSING] Relic Hunter (1999):
+    Season 2: Missing episodes 1-22
+
+  [MISSING] Reno 911! (2003):
+    Season 4: Missing episodes 1-3, 5-6, 8-11, 14
+  [OK] Resident Alien (2021): Complete
+  [OK] Revolution (2012): Complete
+  [OK] Rome (2005): Complete
+  [OK] Rules of Engagement (2007): Complete
+  [OK] Sabrina, The Teenage Witch (1996): Complete
+  [OK] Sanctuary (2008): Complete
+
+  [MISSING] Schitt's Creek (2015):
+    Season 6: Missing episodes 1, 9
+
+  [MISSING] Scooby-Doo and Guess Who! (2019):
+    Season 1: Missing episodes 2, 5, 9, 11-12, 21, 24
+    Season 2: Missing episodes 2, 4, 9-10, 19, 23, 25
+
+  [MISSING] Scrubs (2001):
+    Season 3: Missing episodes 1-22
+    Season 4: Missing episodes 1-25
+    Season 5: Missing episodes 1-24
+    Season 6: Missing episodes 1-22
+    Season 7: Missing episodes 1-11
+
+  [MISSING] Sea Hunt (1958):
+    Season 1: Missing episodes 1-39
+    Season 2: Missing episodes 1-39
+    Season 3: Missing episodes 1-23, 25-39
+    Season 4: Missing episodes 1-38
+  [OK] Secret Diary of a Call Girl (2007): Complete
+  [OK] Severance (2022): Complete
+
+  [MISSING] Sex and the City (1998):
+    Season 2: Missing episodes 10-18
+    Season 3: Missing episodes 1-7, 9-12, 14-17
+    Season 4: Missing episodes 4-12, 14-16, 18
+    Season 5: Missing episodes 3-4, 6-8
+    Season 6: Missing episodes 1, 9-11, 14-18
+
+  [MISSING] Shifting Gears (2025):
+    Season 2: Missing episodes 6-13
+  [OK] Shining Vale (2022): Complete
+
+  [MISSING] Shrinking (2023):
+    Season 3: Missing episodes 1-11
+
+  [MISSING] Silicon Valley (2013):
+    Season 1: Missing episodes 1-8
+  [OK] Six Feet Under (2001): Complete
+
+  [MISSING] Sliders (1995):
+    Season 1: Missing episodes 1
+  [OK] Slow Horses (2022): Complete
+  [OK] Smallville (2001): Complete
+
+  [MISSING] Space - 1999 (1975):
+    Season 2: Missing episodes 22
+
+  [MISSING] Spaced (1999):
+    Season 1: Missing episodes 1-7
+    Season 2: Missing episodes 1-2, 4-7
+  [OK] Spartacus (2010): Complete
+  [OK] Star Trek (1966): Complete
+
+  [MISSING] Star Trek - Deep Space Nine (1993):
+    Season 1: Missing episodes 3-12
+    Season 3: Missing episodes 3-5, 10-13, 19-22
+    Season 5: Missing episodes 23-26
+    Season 6: Missing episodes 7-26
+
+  [MISSING] Star Trek - Discovery (2017):
+    Season 1: Missing episodes 15
+  [OK] Star Trek - Enterprise (2001): Complete
+
+  [MISSING] Star Trek - The Next Generation (1987):
+    Season 1: Missing episodes 1-25
+
+  [MISSING] Star Trek - Voyager (1995):
+    Season 1: Missing episodes 1-15
+    Season 2: Missing episodes 1-26
+    Season 3: Missing episodes 1-26
+    Season 4: Missing episodes 1-26
+    Season 5: Missing episodes 2-25
+    Season 6: Missing episodes 1-26
+    Season 7: Missing episodes 2-25
+  [OK] Stargate Atlantis (2004): Complete
+
+  [MISSING] Stargate SG-1 (1997):
+    Season 1: Missing episodes 22
+  [OK] Stargate Universe (2009): Complete
+  [OK] Stargirl (2020): Complete
+  [OK] Succession (2018): Complete
+  [OK] Supergirl (2015): Complete
+  [OK] Superman & Lois (2021): Complete
+
+  [MISSING] Taskmaster (2015):
+    Season 14: Missing episodes 1-10
+    Season 16: Missing episodes 3
+    Season 17: Missing episodes 3
+    Season 18: Missing episodes 1-3, 6-10
+    Season 19: Missing episodes 1-10
+    Season 20: Missing episodes 1-2, 4, 8-10
+  [OK] Taxi (1978): Complete
+  [OK] Ted Lasso (2020): Complete
+
+  [MISSING] Tenacious D (1997):
+    Season 1: Missing episodes 4-6
+  [OK] The 100 (2014): Complete
+
+  [MISSING] The A-Team (1983):
+    Season 1: Missing episodes 6, 12
+
+  [MISSING] The Agency (2024):
+    Season 1: Missing episodes 11-22
+    Season 2: Missing episodes 1-22
+  [OK] The Americans (2013): Complete
+
+  [MISSING] The Andy Griffith Show (1960):
+    Season 8: Missing episodes 18-30
+
+  [MISSING] The Beverly Hillbillies (1962):
+    Season 2: Missing episodes 20-36
+    Season 3: Missing episodes 1-34
+    Season 4: Missing episodes 1-32
+    Season 5: Missing episodes 1-30
+    Season 6: Missing episodes 1-30
+    Season 7: Missing episodes 1-26
+    Season 8: Missing episodes 1-26
+    Season 9: Missing episodes 1-24
+  [OK] The Big Bang Theory (2007): Complete
+  [OK] The Blacklist (2013): Complete
+  [OK] The Bold Type (2017): Complete
+
+  [MISSING] The Boys (2019):
+    Season 5: Missing episodes 1-8
+
+  [MISSING] The Brady Bunch (1969):
+    Season 1: Missing episodes 5-6, 9-10, 13, 15, 17, 22
+    Season 2: Missing episodes 23
+    Season 3: Missing episodes 1, 7, 12, 16-17, 21-22
+    Season 4: Missing episodes 1, 7, 15, 21, 23
+    Season 5: Missing episodes 1, 3-4, 18, 20
+
+  [MISSING] The Bureau (2015):
+    Season 1: Missing episodes 1-2, 11-13
+  [OK] The Continental (2023): Complete
+  [OK] The Corner (2000): Complete
+
+  [MISSING] The Dead Zone (2002):
+    Season 2: Missing episodes 1-19
+    Season 3: Missing episodes 1-12
+    Season 5: Missing episodes 1-11
+    Season 6: Missing episodes 2, 4, 7-8, 11
+
+  [MISSING] The Defiant Ones (2017):
+    Season 1: Missing episodes 3-4
+  [OK] The Deuce (2017): Complete
+
+  [MISSING] The Drew Carey Show (1995):
+    Season 1: Missing episodes 2, 17, 20
+    Season 4: Missing episodes 1-27
+    Season 7: Missing episodes 1-2
+    Season 8: Missing episodes 1-26
+
+  [MISSING] The Dukes of Hazzard (1979):
+    Season 5: Missing episodes 18-21
+    Season 7: Missing episodes 16-17
+  [OK] The Endgame (2022): Complete
+  [OK] The Eric Andre Show (2012): Complete
+  [OK] The Expanse (2015): Complete
+  [OK] The Falcon and The Winter Soldier (2021): Complete
+  [OK] The Family Man (2019): Complete
+  [OK] The Flash (2014): Complete
+  [OK] The Flight Attendant (2020): Complete
+  [OK] The Following (2013): Complete
+  [OK] The Gilded Age (2022): Complete
+
+  [MISSING] The Golden Girls (1985):
+    Season 1: Missing episodes 4-25
+    Season 5: Missing episodes 1-26
+
+  [MISSING] The Good Doctor (2017):
+    Season 5: Missing episodes 3, 17
+
+  [MISSING] The Good Place (2016):
+    Season 2: Missing episodes 1-9, 12
+    Season 4: Missing episodes 1-6, 8, 12
+  [OK] The Good Wife (2009): Complete
+
+  [MISSING] The Grand Tour (2016):
+    Season 2: Missing episodes 7
+  [OK] The Green Planet (2022): Complete
+  [OK] The IT Crowd (2006): Complete
+
+  [MISSING] The Jinx (2015):
+    Season 1: Missing episodes 1-6
+    Season 2: Missing episodes 3
+  [OK] The Last of Us (2023): Complete
+
+  [MISSING] The Layover (2011):
+    Season 1: Missing episodes 1-10
+  [OK] The Leftovers (2014): Complete
+  [OK] The Librarians (2014): Complete
+
+  [MISSING] The Love Boat (1977):
+    Season 1: Missing episodes 25
+    Season 3: Missing episodes 27-28
+    Season 5: Missing episodes 30-31
+    Season 10: Missing episodes 1-4
+  [OK] The Mandalorian (2019): Complete
+  [OK] The Marvelous Mrs. Maisel (2017): Complete
+
+  [MISSING] The Mind of the Married Man (2001):
+    Season 2: Missing episodes 1-10
+  [OK] The Morning Show (2019): Complete
+  [OK] The Naked Director (2019): Complete
+
+  [MISSING] The Nanny (1993):
+    Season 6: Missing episodes 1-11, 13-22
+
+  [MISSING] The Office (2001):
+    Season 2: Missing episodes 7-22
+    Season 3: Missing episodes 1-23
+    Season 4: Missing episodes 1-14
+    Season 5: Missing episodes 1-26
+    Season 6: Missing episodes 1-24
+    Season 7: Missing episodes 1-24
+    Season 8: Missing episodes 1-24
+    Season 9: Missing episodes 1-23
+  [OK] The Office (US) (2005): Complete
+  [OK] The Orville (2017): Complete
+  [OK] The Pacific (2010): Complete
+
+  [MISSING] The Pitt (2025):
+    Season 2: Missing episodes 2-15
+
+  [MISSING] The Rehearsal (2022):
+    Season 2: Missing episodes 1-6
+  [OK] The Rockford Files (1974): Complete
+
+  [MISSING] The Rookie (2018):
+    Season 8: Missing episodes 1-6
+  [OK] The Santa Clauses (2022): Complete
+  [OK] The Sarah Jane Adventures (2007): Complete
+  [OK] The Sopranos (1999): Complete
+
+  [MISSING] The Suite Life of Zack & Cody (2005):
+    Season 1: Missing episodes 18
+
+  [MISSING] The Suite Life on Deck (2008):
+    Season 2: Missing episodes 1-2, 29-30
+  [OK] The Thick of It (2005): Complete
+  [OK] The Thundermans (2013): Complete
+  [OK] The Triangle (2005): Complete
+
+  [MISSING] The Walking Dead (2010):
+    Season 1: Missing episodes 1-6
+    Season 6: Missing episodes 1
+    Season 8: Missing episodes 13
+  [OK] The West Wing (1999): Complete
+  [OK] The White Lotus (2021): Complete
+
+  [MISSING] The Wild Wild West (1965):
+    Season 4: Missing episodes 18, 22-24
+
+  [MISSING] The Witcher (2019):
+    Season 1: Missing episodes 1-8
+    Season 3: Missing episodes 1, 3, 6-8
+  [OK] The Wonder Years (1988): Complete
+
+  [MISSING] The X-Files (1993):
+    Season 11: Missing episodes 1
+
+  [MISSING] This Is Us (2016):
+    Season 6: Missing episodes 1-9, 11, 14
+  [OK] Three's Company (1977): Complete
+
+  [MISSING] Through the Wormhole (2010):
+    Season 7: Missing episodes 2
+    Season 8: Missing episodes 4
+  [OK] Togetherness (2015): Complete
+
+  [MISSING] Top Gear (2002):
+    Season 8: Missing episodes 1-8
+    Season 14: Missing episodes 1-6
+    Season 15: Missing episodes 1, 3, 5-6
+    Season 16: Missing episodes 1-2, 4
+    Season 25: Missing episodes 1-6
+    Season 28: Missing episodes 6
+    Season 33: Missing episodes 1-5
+  [OK] Torchwood (2006): Complete
+  [OK] Travelers (2016): Complete
+
+  [MISSING] Treme (2010):
+    Season 3: Missing episodes 7, 10
+    Season 4: Missing episodes 5
+  [OK] True Blood (2008): Complete
+  [OK] True Detective (2014): Complete
+  [OK] Tulsa King (2022): Complete
+  [OK] Twin Peaks (1990): Complete
+  [OK] UFO (1970): Complete
+  [OK] Under the Dome (2013): Complete
+
+  [MISSING] Upstairs Downstairs (2010):
+    Season 1: Missing episodes 4-13
+    Season 2: Missing episodes 7-13
+    Season 3: Missing episodes 1-13
+    Season 4: Missing episodes 1-13
+    Season 5: Missing episodes 1-16
+  [OK] V (2009): Complete
+
+  [MISSING] VICE (2013):
+    Season 1: Missing episodes 1-10
+    Season 2: Missing episodes 1-12
+    Season 3: Missing episodes 1-10, 12-14
+    Season 4: Missing episodes 2-7, 9-10, 13, 17
+  [OK] Veep (2012): Complete
+  [OK] Vice Principals (2016): Complete
+  [OK] WandaVision (2021): Complete
+  [OK] Warehouse 13 (2009): Complete
+  [OK] Watchmen (2019): Complete
+  [OK] Wednesday (2022): Complete
+  [OK] Weeds (2005): Complete
+  [OK] Westworld (2016): Complete
+  [OK] What We Do in the Shadows (2019): Complete
+
+  [MISSING] Whose Line Is It Anyway! (US) (1998):
+    Season 1: Missing episodes 1-12
+    Season 2: Missing episodes 11, 14, 23
+    Season 3: Missing episodes 9
+    Season 4: Missing episodes 1-20
+    Season 5: Missing episodes 1-15
+    Season 6: Missing episodes 1-17
+    Season 7: Missing episodes 1-12
+    Season 8: Missing episodes 1-20
+    Season 11: Missing episodes 2-7, 10-14
+    Season 12: Missing episodes 21-22
+    Season 13: Missing episodes 1-13, 15-16
+  [OK] Why Women Kill (2019): Complete
+
+  [MISSING] Witches of East End (2013):
+    Season 1: Missing episodes 1-10
+  [OK] Wizards of Waverly Place (2007): Complete
+
+  [MISSING] Yellowstone (2018):
+    Season 3: Missing episodes 10
+    Season 5: Missing episodes 8, 12
+
+  [MISSING] Yes Minister (1980):
+    Season 2: Missing episodes 7
+    Season 3: Missing episodes 1-7
+  [OK] Yes, Prime Minister (1986): Complete
+  [OK] Young Sheldon (2017): Complete
+
+  [MISSING] iZombie (2015):
+    Season 3: Missing episodes 6-8
+  [OK] seaQuest DSV (1993): Complete
+
+============================================================
+
+Scan complete!

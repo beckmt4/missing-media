@@ -1,0 +1,41 @@
+Remove-Item: C:\Users\Tom Beck\Projects\missing media\cleanup_duplicates.ps1:6509:1
+Line |
+6509 |  Remove-Item -Path "\\192.168.1.147\Domestic_Series\The Blacklist (201 …
+     |  ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+     | Cannot find path '\\192.168.1.147\Domestic_Series\The Blacklist (2013)\S08\The Blacklist_S08E14_Mis�re.mkv' because it does not exist.
+
+Remove-Item: C:\Users\Tom Beck\Projects\missing media\cleanup_duplicates.ps1:7662:1
+Line |
+7662 |  Remove-Item -Path "\\192.168.1.147\Domestic_Series\The White Lotus (2 …
+     |  ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+     | Cannot find path '\\192.168.1.147\Domestic_Series\The White Lotus (2021)\S01\The White Lotus_S01E07_The White Lotus_ Inside S1 E3.mkv'
+     | because it does not exist.
+
+Remove-Item: C:\Users\Tom Beck\Projects\missing media\cleanup_duplicates.ps1:7669:1
+Line |
+7669 |  Remove-Item -Path "\\192.168.1.147\Domestic_Series\The White Lotus (2 …
+     |  ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+     | Cannot find path '\\192.168.1.147\Domestic_Series\The White Lotus (2021)\S01\The White Lotus_S01E08_The White Lotus_ Inside S1 E4.mkv'
+     | because it does not exist.
+
+Remove-Item: C:\Users\Tom Beck\Projects\missing media\cleanup_duplicates.ps1:7676:1
+Line |
+7676 |  Remove-Item -Path "\\192.168.1.147\Domestic_Series\The White Lotus (2 …
+     |  ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+     | Cannot find path '\\192.168.1.147\Domestic_Series\The White Lotus (2021)\S01\The White Lotus_S01E09_The White Lotus_ Inside S1 E5.mkv'
+     | because it does not exist.
+
+Remove-Item: C:\Users\Tom Beck\Projects\missing media\cleanup_duplicates.ps1:7791:1
+Line |
+7791 |  Remove-Item -Path "\\192.168.1.147\Domestic_Series\The White Lotus (2 …
+     |  ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+     | Cannot find path '\\192.168.1.147\Domestic_Series\The White Lotus (2021)\S02\The White Lotus_S02E09_The White Lotus_ Unpacking S2 E2.mkv'
+     | because it does not exist.
+
+Remove-Item: C:\Users\Tom Beck\Projects\missing media\cleanup_duplicates.ps1:7798:1
+Line |
+7798 |  Remove-Item -Path "\\192.168.1.147\Domestic_Series\The White Lotus (2 …
+     |  ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+     | Cannot find path '\\192.168.1.147\Domestic_Series\The White Lotus (2021)\S02\The White Lotus_S02E10_The White Lotus_ Unpacking S2 E3.mkv'
+     | because it does not exist.
+

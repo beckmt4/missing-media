@@ -1,0 +1,19 @@
+Traceback (most recent call last):
+Missing Media Scanner
+============================================================
+
+Scanning TV shows in: \\192.168.1.147\Domestic_Series, \\192.168.1.147\Animated_Series, \\192.168.1.147\Anime_Series, \\192.168.1.147\International_Series
+Found 515 TV shows
+
+Analyzing: 1000 Ways to Die (2008) (63 files)...
+  File "<frozen runpy>", line 198, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "C:\Users\Tom Beck\Projects\missing media\src\main.py", line 143, in <module>
+    main()
+    ~~~~^^
+  File "C:\Users\Tom Beck\Projects\missing media\src\main.py", line 98, in main
+    result = find_missing_episodes(show_name, files, tmdb_client, parser)
+  File "C:\Users\Tom Beck\Projects\missing media\src\main.py", line 56, in find_missing_episodes
+    for ep_num in tmdb_episodes:
+                  ^^^^^^^^^^^^^
+TypeError: 'int' object is not iterable
